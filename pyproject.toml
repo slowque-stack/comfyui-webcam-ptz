@@ -1,0 +1,21 @@
+[project]
+name = "comfyui-webcam-ptz"
+description = "Webcam capture node with pan/tilt/zoom, camera selection by name, camera settings, burst capture, motion mask and a live on-node preview with PTZ pad."
+version = "1.0.0"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = [
+    "opencv-python-headless>=4.8",
+]
+classifiers = [
+    "Operating System :: Microsoft :: Windows",
+]
+
+[project.urls]
+Repository = "https://github.com/slowque-stack/comfyui-webcam-ptz"
+Documentation = "https://github.com/slowque-stack/comfyui-webcam-ptz/blob/main/docs/USER_GUIDE.md"
+"Bug Tracker" = "https://github.com/slowque-stack/comfyui-webcam-ptz/issues"
+
+[tool.comfy]
+PublisherId = "slowque-stack"
+DisplayName = "Webcam Capture (PTZ)"
