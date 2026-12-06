@@ -1,0 +1,5 @@
+# ComfyUI Webcam PTZ
+# torch, numpy and aiohttp come with ComfyUI itself.
+# ComfyUI portable already ships OpenCV; installing this file is only needed
+# for a plain (venv / manual) ComfyUI install without any opencv package.
+opencv-python-headless>=4.8

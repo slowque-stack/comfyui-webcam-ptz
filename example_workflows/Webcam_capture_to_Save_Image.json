@@ -1,0 +1,558 @@
+{
+  "id": "b4951a5e-2436-41cb-a13e-6a20ee0fcbde",
+  "revision": 0,
+  "last_node_id": 6,
+  "last_link_id": 3,
+  "nodes": [
+    {
+      "id": 1,
+      "type": "MarkdownNote",
+      "pos": [
+        40,
+        30
+      ],
+      "size": [
+        860,
+        150
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "properties": {},
+      "widgets_values": [
+        "## Webcam capture → Save Image\n\n1. Pick your camera in **device** (press **⟳ devices** on the node after plugging one in).\n2. Press **▶ Live** for a preview, and use the arrow pad / **＋ －** to aim and zoom (hardware PTZ where the camera has it, digital crop otherwise).\n3. Queue: every run takes a fresh frame. The **info** text shows the format the camera really delivered and which controls it lacks. **Webcam List Devices** prints every camera and its supported controls."
+      ],
+      "widgets_values_named": {
+        "text": "## Webcam capture → Save Image\n\n1. Pick your camera in **device** (press **⟳ devices** on the node after plugging one in).\n2. Press **▶ Live** for a preview, and use the arrow pad / **＋ －** to aim and zoom (hardware PTZ where the camera has it, digital crop otherwise).\n3. Queue: every run takes a fresh frame. The **info** text shows the format the camera really delivered and which controls it lacks. **Webcam List Devices** prints every camera and its supported controls."
+      },
+      "color": "#432",
+      "bgcolor": "#653"
+    },
+    {
+      "id": 2,
+      "type": "WebcamCapturePTZ",
+      "pos": [
+        40,
+        210
+      ],
+      "size": [
+        400,
+        980
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "settings",
+          "name": "settings",
+          "shape": 7,
+          "type": "WEBCAM_SETTINGS",
+          "link": null
+        },
+        {
+          "localized_name": "device",
+          "name": "device",
+          "type": "COMBO",
+          "widget": {
+            "name": "device"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "backend",
+          "name": "backend",
+          "type": "COMBO",
+          "widget": {
+            "name": "backend"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "resolution",
+          "name": "resolution",
+          "type": "COMBO",
+          "widget": {
+            "name": "resolution"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "width",
+          "name": "width",
+          "type": "INT",
+          "widget": {
+            "name": "width"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "height",
+          "name": "height",
+          "type": "INT",
+          "widget": {
+            "name": "height"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "if_size_unsupported",
+          "name": "if_size_unsupported",
+          "type": "COMBO",
+          "widget": {
+            "name": "if_size_unsupported"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "fps",
+          "name": "fps",
+          "type": "INT",
+          "widget": {
+            "name": "fps"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "pixel_format",
+          "name": "pixel_format",
+          "type": "COMBO",
+          "widget": {
+            "name": "pixel_format"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "ptz_mode",
+          "name": "ptz_mode",
+          "type": "COMBO",
+          "widget": {
+            "name": "ptz_mode"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "pan",
+          "name": "pan",
+          "type": "FLOAT",
+          "widget": {
+            "name": "pan"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "tilt",
+          "name": "tilt",
+          "type": "FLOAT",
+          "widget": {
+            "name": "tilt"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "zoom",
+          "name": "zoom",
+          "type": "FLOAT",
+          "widget": {
+            "name": "zoom"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "ptz_settle_ms",
+          "name": "ptz_settle_ms",
+          "type": "INT",
+          "widget": {
+            "name": "ptz_settle_ms"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "batch_size",
+          "name": "batch_size",
+          "type": "INT",
+          "widget": {
+            "name": "batch_size"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "interval_ms",
+          "name": "interval_ms",
+          "type": "INT",
+          "widget": {
+            "name": "interval_ms"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "warmup_frames",
+          "name": "warmup_frames",
+          "type": "INT",
+          "widget": {
+            "name": "warmup_frames"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "rotate",
+          "name": "rotate",
+          "type": "COMBO",
+          "widget": {
+            "name": "rotate"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "mirror",
+          "name": "mirror",
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "mirror"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "flip_vertical",
+          "name": "flip_vertical",
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "flip_vertical"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "keep_open",
+          "name": "keep_open",
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "keep_open"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "image",
+          "name": "image",
+          "type": "IMAGE",
+          "links": [
+            1
+          ]
+        },
+        {
+          "localized_name": "motion_mask",
+          "name": "motion_mask",
+          "type": "MASK",
+          "links": null
+        },
+        {
+          "localized_name": "info",
+          "name": "info",
+          "type": "STRING",
+          "links": [
+            2
+          ]
+        },
+        {
+          "localized_name": "width",
+          "name": "width",
+          "type": "INT",
+          "links": null
+        },
+        {
+          "localized_name": "height",
+          "name": "height",
+          "type": "INT",
+          "links": null
+        }
+      ],
+      "properties": {
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {}
+        },
+        "cnr_id": "comfyui-workflow-encrypt",
+        "ver": "1.0.0",
+        "Node name for S&R": "WebcamCapturePTZ"
+      },
+      "widgets_values": [
+        "0: default camera",
+        "DirectShow",
+        "1280x720",
+        1280,
+        720,
+        "center-crop & scale",
+        0,
+        "MJPG",
+        "hardware, digital fallback",
+        0,
+        0,
+        0,
+        800,
+        1,
+        0,
+        5,
+        "none",
+        false,
+        false,
+        false
+      ],
+      "widgets_values_named": {
+        "device": "0: default camera",
+        "backend": "DirectShow",
+        "resolution": "1280x720",
+        "width": 1280,
+        "height": 720,
+        "if_size_unsupported": "center-crop & scale",
+        "fps": 0,
+        "pixel_format": "MJPG",
+        "ptz_mode": "hardware, digital fallback",
+        "pan": 0,
+        "tilt": 0,
+        "zoom": 0,
+        "ptz_settle_ms": 800,
+        "batch_size": 1,
+        "interval_ms": 0,
+        "warmup_frames": 5,
+        "rotate": "none",
+        "mirror": false,
+        "flip_vertical": false,
+        "keep_open": false
+      }
+    },
+    {
+      "id": 3,
+      "type": "SaveImage",
+      "pos": [
+        480,
+        210
+      ],
+      "size": [
+        420,
+        420
+      ],
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "images",
+          "name": "images",
+          "type": "IMAGE",
+          "link": 1
+        },
+        {
+          "localized_name": "filename_prefix",
+          "name": "filename_prefix",
+          "type": "STRING",
+          "widget": {
+            "name": "filename_prefix"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "images",
+          "name": "images",
+          "type": "IMAGE",
+          "links": null
+        }
+      ],
+      "properties": {
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {}
+        },
+        "cnr_id": "comfy-core",
+        "ver": "0.46.0",
+        "Node name for S&R": "SaveImage"
+      },
+      "widgets_values": [
+        "webcam/capture"
+      ],
+      "widgets_values_named": {
+        "filename_prefix": "webcam/capture"
+      }
+    },
+    {
+      "id": 4,
+      "type": "PreviewAny",
+      "pos": [
+        480,
+        670
+      ],
+      "size": [
+        420,
+        200
+      ],
+      "flags": {},
+      "order": 3,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "source",
+          "name": "source",
+          "type": "*",
+          "link": 2
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "STRING",
+          "name": "STRING",
+          "type": "STRING",
+          "links": null
+        }
+      ],
+      "title": "info",
+      "properties": {
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {}
+        },
+        "cnr_id": "comfy-core",
+        "ver": "0.46.0",
+        "Node name for S&R": "PreviewAny"
+      },
+      "widgets_values": [],
+      "widgets_values_named": {}
+    },
+    {
+      "id": 5,
+      "type": "WebcamListDevicesPTZ",
+      "pos": [
+        940,
+        210
+      ],
+      "size": [
+        300,
+        80
+      ],
+      "flags": {},
+      "order": 4,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "refresh",
+          "name": "refresh",
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "refresh"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "devices",
+          "name": "devices",
+          "type": "STRING",
+          "links": [
+            3
+          ]
+        }
+      ],
+      "properties": {
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {}
+        },
+        "cnr_id": "comfyui-workflow-encrypt",
+        "ver": "1.0.0",
+        "Node name for S&R": "WebcamListDevicesPTZ"
+      },
+      "widgets_values": [
+        true
+      ],
+      "widgets_values_named": {
+        "refresh": true
+      }
+    },
+    {
+      "id": 6,
+      "type": "PreviewAny",
+      "pos": [
+        940,
+        330
+      ],
+      "size": [
+        420,
+        320
+      ],
+      "flags": {},
+      "order": 5,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "source",
+          "name": "source",
+          "type": "*",
+          "link": 3
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "STRING",
+          "name": "STRING",
+          "type": "STRING",
+          "links": null
+        }
+      ],
+      "title": "cameras and controls",
+      "properties": {
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {}
+        },
+        "cnr_id": "comfy-core",
+        "ver": "0.46.0",
+        "Node name for S&R": "PreviewAny"
+      },
+      "widgets_values": [],
+      "widgets_values_named": {}
+    }
+  ],
+  "links": [
+    [
+      1,
+      2,
+      0,
+      3,
+      0,
+      "IMAGE"
+    ],
+    [
+      2,
+      2,
+      2,
+      4,
+      0,
+      "STRING"
+    ],
+    [
+      3,
+      5,
+      0,
+      6,
+      0,
+      "STRING"
+    ]
+  ],
+  "groups": [],
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 1,
+      "offset": [
+        0,
+        0
+      ]
+    },
+    "anomalous_hashes": {}
+  },
+  "version": 0.4
+}
