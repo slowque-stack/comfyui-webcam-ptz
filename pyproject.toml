@@ -17,5 +17,5 @@ Documentation = "https://github.com/slowque-stack/comfyui-webcam-ptz/blob/main/d
 "Bug Tracker" = "https://github.com/slowque-stack/comfyui-webcam-ptz/issues"
 
 [tool.comfy]
-PublisherId = "slowque-stack"
+PublisherId = "slowque"
 DisplayName = "Webcam Capture (PTZ)"
