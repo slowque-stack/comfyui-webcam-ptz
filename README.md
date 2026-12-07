@@ -1,5 +1,7 @@
 # ComfyUI Webcam PTZ
 
+[![Comfy Registry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.comfy.org%2Fnodes%2Fcomfyui-webcam-ptz&query=%24.downloads&label=Comfy%20Registry&suffix=%20installs&color=blue)](https://registry.comfy.org/nodes/comfyui-webcam-ptz)
+
 Captures frames from a webcam inside ComfyUI. Pick the camera by name, aim it with pan/tilt/zoom, and take single shots, bursts or time-lapses as a normal `IMAGE` batch.
 
 The node **Webcam Capture (PTZ)** (category `image/webcam`) drives the camera's own motors and optical zoom where it has them (for example an EMEET PIXY or other UVC PTZ camera). Any axis the camera lacks is done by digital crop, so every webcam works. A live preview and a PTZ pad sit right on the node.
